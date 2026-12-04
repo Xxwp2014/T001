@@ -112,7 +112,7 @@ https://api.sexnguon.com/api.php/provide/vod/
 
 {"key":"nowav","name":"nowav","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/cr/nowav.json","jar":"./xyq.jar"},
 {"key": "富二代资源","name": "富二代资源","type":0,"api": "http://f2dcj6.com/sapi?ac=list", "searchable": 1,"quickSearch": 1, "filterable": 0 },    
-{"key":"B2","name":"B2","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://shayuapi.com/api.php/Seacms/vod"},
+{"key":"B2","name":"B2","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://shayuapi.com/api.php/Seacms/vod"},
 {"key": "jkun资源","name": "jkun资源","api":"csp_JsSpider","type": 3, "ext": "./lib/cr/bzvod.js?url=https://jkunzyapi.com/api.php/seaxml/vod&db=1", "searchable": 0,"quickSearch": 0},
 {"key": "jkun资源2","name": "jkun资源2","api":"csp_JsSpider","type": 3, "ext": "./lib/cr/bzvod.js?url=https://www.jkunzyapi.com/api.php/provide/vod&db=1", "searchable": 0,"quickSearch": 0},
 
@@ -123,11 +123,11 @@ https://api.sexnguon.com/api.php/provide/vod/
 {"key":"18c","name":"️18C","type":3,"api":"csp_XYQHiker","searchable":0,"quickSearch":0,"filterable":0,"ext":"./lib/cr/18c.json","jar":"./xyq.jar"},
 {"key":"18d","name":"️18D","type":3,"api":"csp_XYQHiker","searchable":0,"quickSearch":0,"filterable":0,"ext":"./lib/cr/18d.json","jar":"./xyq.jar"},
 {"key": "奥斯卡资源","name":"奥斯卡资源","api":"csp_JsSpider","type": 3, "ext": "./lib/cr/bzvod.js?url=https://aosikazy.com/api.php/provide/vod&db=1", "searchable": 0,"quickSearch": 0},
-{"key": "ddkbo","name": "ddkbo","type": 0, "api": "https://thingproxy.freeboard.io/fetch/http://ddkbo.com/api.php/provide/vod", "searchable": 0,"quickSearch":0},
+{"key": "ddkbo","name": "ddkbo","type": 0, "api": "https://netbook.watano.top/cdn/http://ddkbo.com/api.php/provide/vod", "searchable": 0,"quickSearch":0},
 {"key":"B34","name":"B34","type":0,"searchable":0,"quickSearch":0,"api":"http://bttcjz.com/inc/sapi.php"},
 {"key":"B36","name":"B36","type":0,"searchable":0,"quickSearch":0,"api":"http://hysscj.com/inc/sapi.php"},
-{"name":"大地资源","key":"00大地资源","type":0,"api":"https://thingproxy.freeboard.io/fetch/https://dadiapi.com/api.php","searchable":0,"quickSearch":0},
-{"key":"大地采集","name":"大地","type":0,"searchable":0,"quickSearch":0,"api":"https://thingproxy.freeboard.io/fetch/https://dadiapi.com/apple_m3u8.php","playUrl":"https://play.dadiapi.com/watch?url="}
+{"name":"大地资源","key":"00大地资源","type":0,"api":"https://netbook.watano.top/cdn/https://dadiapi.com/api.php","searchable":0,"quickSearch":0},
+{"key":"大地采集","name":"大地","type":0,"searchable":0,"quickSearch":0,"api":"https://netbook.watano.top/cdn/https://dadiapi.com/apple_m3u8.php","playUrl":"https://play.dadiapi.com/watch?url="}
 
 //{"key":"老色逼资源0","name":"老色逼资源0","type":0,"api":"https://apilsbzy1.com/api.php/provide/vod/at/xml","searchable":1,"quickSearch":1,"filterable":1},
 
@@ -213,61 +213,61 @@ https://api.sexnguon.com/api.php/provide/vod/
 
 // {"key": "爱爱影视","name": "爱爱影视1","type": 1,"api": "http://aays.专用.top/api.php/provide/vod/", "searchable": 1,"quickSearch": 1, "filterable": 0 },
 
-// {"key":"A84","name":"A84","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://tv.xmb.app/api.php/provide/vod"},
+// {"key":"A84","name":"A84","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://tv.xmb.app/api.php/provide/vod"},
 
-// {"key":"B7","name":"B7","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://to.to-long.com/api.php/provide/vod/at/xml"},
-// {"key":"B8","name":"B8","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://hdys2.com/api.php/provide/vod/at/xml"},
+// {"key":"B7","name":"B7","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://to.to-long.com/api.php/provide/vod/at/xml"},
+// {"key":"B8","name":"B8","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://hdys2.com/api.php/provide/vod/at/xml"},
 
-// {"key":"B9","name":"B9","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://api.sexnguon.com/api.php/provide/vod/at/xml"},
-// {"key":"B10","name":"B10","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://apilj.com/api.php/provide/vod/at/xml"},
+// {"key":"B9","name":"B9","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://api.sexnguon.com/api.php/provide/vod/at/xml"},
+// {"key":"B10","name":"B10","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://apilj.com/api.php/provide/vod/at/xml"},
 
-// {"key":"B31","name":"B31","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://caiji.moduapi.cc/api.php/provide/vod/at/xml"},
-
-
-// {"key":"B4","name":"B4","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://api.11bat.com/api.php/provide/vod/at/xml"},
-
-// {"key":"B28","name":"B28","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://api.998zy.com/api.php/provide/vod/at/xml"},
-// {"key":"B29","name":"B29","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://beiyong.slapibf.com/api.php/provide/vod/at/xml"},
-
-// {"key":"A79","name":"A79","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://slapibf.com/api.php/provide/vod"},
-
-// {"key":"B37","name":"B37","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://www.lajiaozy18.com/api.php/provide/vod/at/xml"},
-
-// {"key":"A1","name":"A1","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://155zy2.com/api.php/provide/vod"},
-
-// {"key":"A3","name":"A3","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://bt4.cc/api.php/provide/vod/from/mdm3u8"},
-
-// {"key":"A8","name":"A8","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://lebozy5.com/api.php/provide/vod"},
-// {"key":"A10","name":"A10","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://www.244444.xyz/api.php/provide/vod"},
+// {"key":"B31","name":"B31","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://caiji.moduapi.cc/api.php/provide/vod/at/xml"},
 
 
-// {"key":"A36","name":"A36","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://apiyutu.com/api.php/provide/vod"},
-// {"key":"A63","name":"A63","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://jipinzyapi.com/api.php/provide/vod/?ac=list"},
-// {"key":"A64","name":"A64","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://jkunzy.com/api.php/provide/vod"},
+// {"key":"B4","name":"B4","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://api.11bat.com/api.php/provide/vod/at/xml"},
+
+// {"key":"B28","name":"B28","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://api.998zy.com/api.php/provide/vod/at/xml"},
+// {"key":"B29","name":"B29","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://beiyong.slapibf.com/api.php/provide/vod/at/xml"},
+
+// {"key":"A79","name":"A79","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://slapibf.com/api.php/provide/vod"},
+
+// {"key":"B37","name":"B37","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://www.lajiaozy18.com/api.php/provide/vod/at/xml"},
+
+// {"key":"A1","name":"A1","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://155zy2.com/api.php/provide/vod"},
+
+// {"key":"A3","name":"A3","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://bt4.cc/api.php/provide/vod/from/mdm3u8"},
+
+// {"key":"A8","name":"A8","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://lebozy5.com/api.php/provide/vod"},
+// {"key":"A10","name":"A10","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://www.244444.xyz/api.php/provide/vod"},
+
+
+// {"key":"A36","name":"A36","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://apiyutu.com/api.php/provide/vod"},
+// {"key":"A63","name":"A63","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://jipinzyapi.com/api.php/provide/vod/?ac=list"},
+// {"key":"A64","name":"A64","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://jkunzy.com/api.php/provide/vod"},
 // {"key":"jkun资源","name":"jkun资源","type":1,"api":"https://jkunzyapi.com/api.php/seaxml/vod","searchable":1,"quickSearch":1},
 
 
 
-// {"key":"A68","name":"A68","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://laosebizy.com/api.php/provide/vod"},
+// {"key":"A68","name":"A68","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://laosebizy.com/api.php/provide/vod"},
 
 
-// {"key":"A78","name":"A78","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://shayuapi.com/api.php/provide/vod/at/json"},
+// {"key":"A78","name":"A78","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://shayuapi.com/api.php/provide/vod/at/json"},
 
-// {"key":"A88","name":"A88","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://www.avre06.com/api.php/Prodao/vod"},
+// {"key":"A88","name":"A88","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://www.avre06.com/api.php/Prodao/vod"},
 
-// {"key":"A98","name":"A98","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://www.md91.cc/api.php/provide/vod"},
+// {"key":"A98","name":"A98","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://www.md91.cc/api.php/provide/vod"},
 
-// {"key":"A108","name":"A108","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://xiuren.site/api.php/provide/vod"},
-
-
-// {"key":"B33","name":"B33","type":0,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/http://ddkbo.com/api.php"},
-
-// {"key":"A123","name":"A123","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://www.moduzy.com/api.php/provide/vod"},
-
-// {"key":"A128","name":"A128","type":1,"searchable":1,"quickSearch":1,"api":"https://thingproxy.freeboard.io/fetch/https://gayapi.com/api.php/provide/vod"},
+// {"key":"A108","name":"A108","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://xiuren.site/api.php/provide/vod"},
 
 
-	//http://cj.ffzyapi.com/api.php/provide/vod/at/xml/     https://thingproxy.freeboard.io/fetch/http://f2dcj6.com/sapi/provide/vod
+// {"key":"B33","name":"B33","type":0,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/http://ddkbo.com/api.php"},
+
+// {"key":"A123","name":"A123","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://www.moduzy.com/api.php/provide/vod"},
+
+// {"key":"A128","name":"A128","type":1,"searchable":1,"quickSearch":1,"api":"https://netbook.watano.top/cdn/https://gayapi.com/api.php/provide/vod"},
+
+
+	//http://cj.ffzyapi.com/api.php/provide/vod/at/xml/     https://netbook.watano.top/cdn/http://f2dcj6.com/sapi/provide/vod
 ],
 "lives":[
 	{"name":"直播1","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05155.txt"},
