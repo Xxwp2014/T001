@@ -5,17 +5,10 @@ const VODTMP={"mcode":1,"mtype":1,"vod_id":1,"group_id":0,"type_id_1":0,"type_na
 let lastProxy="";
 const proxys=[
 "DIRECT",
-"https://api.allorigins.win/raw?url=",
-"https://corsproxy.bunkum.us/corsproxy/?apiurl=",
-"https://api.codetabs.com/v1/proxy/?quest=",
-"https://api.cors.lol/?url=",
-"https://thingproxy.freeboard.io/fetch/"
+"https://netbook.watano.top/cdn/"
 ];
 const imgProxys=[
-	"https://api.allorigins.win/raw?url=",
-	"https://corsproxy.bunkum.us/corsproxy/?apiurl=",
-	"https://api.codetabs.com/v1/proxy/?quest=",
-	"https://api.cors.lol/?url="
+	""
 ]
 
 function splitProxy(url){
@@ -71,7 +64,7 @@ function getProxyUrl(url,proxyUrl){
 function getNewUrl(url){
 	//
 	try{
-		let url2=getProxyUrl(url,"https://corsproxy.bunkum.us/corsproxy/?apiurl=");
+		let url2=getProxyUrl(url,"https://netbook.watano.top/cdn/");
 		let resp=req(url2);
 		if(resp.url && resp.url!=url2){
 			return decodeURIComponent(resp.url.split("apiurl=")[1]);
@@ -175,6 +168,7 @@ function initTables(qz){
 	execSql(createMyVodsPlaySql);
 	execSql(createMyVodsSql);
 	execSql("alert table my_vods add column fav integer;");
+	
 	localStorage.setItem("inittables","1")
 }
 
@@ -185,11 +179,11 @@ function findVod(mcode,vodid){
 }
 
 function dbOpen(){
-	Db.open();
+	//Db.open();
 }
 
 function dbClose(){
-	Db.close();
+	//Db.close();
 }
 
 function queryNum(sql,param){
@@ -214,7 +208,7 @@ function queryFirst(sql,param){
 
 function querySql(sql,param){
 	let data=[];
-	try{
+	/*try{
 		//dbOpen();
 		data=Db.query(sql,param);
 		console.log(JSON.stringify(data));
@@ -222,11 +216,12 @@ function querySql(sql,param){
 	}catch(e){
 		J.toast(e.msg||e.message);
 		//dbClose();
-	}
+	}*/
 	return data;
 }
 function execSql(sql,param){
 	let result=0;
+	if(result<1)return 1;
 	try{
 		//dbOpen();
 		if(param && param.length>0){
@@ -256,7 +251,7 @@ function getQueryParams(_url) {
 }
 
 function initVodCollectToMyDb(){
-	let vods= Db.queryLocal("select * from vodCollect");
+	/*let vods= Db.queryLocal("select * from vodCollect");
 	//J.toast( (typeof vods )+ "|"+ JSON.stringify(vods));
 	
 	if(vods && vods.length>0){
@@ -272,7 +267,7 @@ function initVodCollectToMyDb(){
 			// 	execSql("update my_vods set fav=1 where vod_pic=?",[tmp.pic]);
 			// }
 		}
-	}
+	}*/
 }
 
 export default { getNewUrl,proxyReq,dealJson,toLive,getProxyUrl,querySql,queryNum,execSql,queryFirst,saveToDb,
