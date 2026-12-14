@@ -25,7 +25,7 @@ function categoryContent(tid,pg,filter,extend){
 		}
 		vods=P.querySql("select * from my_vods_play where fav=1 order by id desc  limit ?,? ",[size*(pg-1),size]);
 	}else if(tid=="5gdb"){
-		vods=Db.queryLocal("select * from `vod_5g` limit ?,? ",[size*(pg-1),size],"/sdcard/TV/my/lib/cr/5g.db");
+		vods=P.queryLocal("select * from `vod_5g` limit ?,? ",[size*(pg-1),size],"/sdcard/TV/my/lib/cr/5g.db");
 	}else{
 		vods=P.querySql("select * from my_vods where mcode=? limit ?,? ",[tid,size*(pg-1),size]);
 	}
@@ -48,7 +48,7 @@ function detailContent(ids){
 	if(id.endsWith("his")||id.endsWith("fav")){
 		vod=P.queryFirst("select * from my_vods_play where id=? ",[nid]);
 	}else if(id.endsWith("5gdb")){
-		let vods2=Db.queryLocal("select * from vod_5g where id=? ",[nid],"/sdcard/TV/my/lib/cr/5g.db");
+		let vods2=P.queryLocal("select * from vod_5g where id=? ",[nid],"/sdcard/TV/my/lib/cr/5g.db");
 		if(vods2)vod=vods2[0];
 		
 	}else {
