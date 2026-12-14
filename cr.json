@@ -2,6 +2,7 @@
 "wallpaper":"./my/imgs/bz.jpg",
 "spider":"./my/sp.jar",
 "sites": [
+{"key":"BZXX","name":"BZBB","type":3,"api": "./BZ.js", "ext": "https://api.niuniuzy.me/api.php/provide/vod/"},
 
 {"key":"vv001","name":"️💃女優💃","type":4,"ext":"./lib/cr/00title05151.json","searchable":0,"quickSearch":0,"filterable":0},
 {"key":"vv002","name":"️👠番號👠","type":4,"ext":"./lib/cr/00title05152.json","searchable":0,"quickSearch":0,"filterable":0},
