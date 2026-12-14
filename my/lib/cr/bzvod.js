@@ -37,6 +37,7 @@ function doVods(vods){
 	return vods;
 }
 function init (ext){
+	J.toast("init");
 	 let params=P.getQueryParams(ext);
 	 vodapi=params["url"];
 	 PROXY_PIC=params["imgproxy"]==1;
@@ -62,7 +63,7 @@ function getClassList(){
 	return classList;
 }
 
-function homeContent(filter){
+function homeContent(filter){J.toast("homeContent");
 	let classList=[];
 	let classStr=localStorage.getItem(mcode+".class");
 	if(classStr && classStr.length>3){
@@ -81,7 +82,7 @@ function homeContent(filter){
 	};
 }
 
-function categoryContent(tid,pg,filter,extend){
+function categoryContent(tid,pg,filter,extend){J.toast("categoryContent");
 	let result={};
 	try{
 		let vods=request(vodapi+"?ac=detail&t="+tid+"&pg="+pg);
@@ -91,7 +92,7 @@ function categoryContent(tid,pg,filter,extend){
 	}
 	return result;
 }
-function detailContent(ids){
+function detailContent(ids){J.toast("detailContent");
 	console.log("==detail==ids:"+JSON.stringify(ids));
 	let id=ids[0];
 	let vod=VODS_CACHE[id+""];
@@ -104,7 +105,7 @@ function detailContent(ids){
 	    list: [vod]
 	};
 }
-function searchContent(key,isquick){
+function searchContent(key,isquick){J.toast("searchContent");
 	console.log("====search==8x01==key:"+key+"|isquick:"+isquick); 
 	let vods=request(vodapi+"?ac=detail&wd="+key);
 	return doVods(vods);
