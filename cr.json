@@ -1,6 +1,6 @@
 {
-"wallpaper":"./my/imgs/bz.jpg",
-"spider":"./my/sp.jar",
+"wallpaper":"./imgs/bz.jpg",
+"spider":"./sp.jar",
 "sites": [
 {"key":"BZXX","name":"BZBB","type":3,"api": "./BZ.js", "ext": "https://api.niuniuzy.me/api.php/provide/vod/"},
 {"key": "shayuapi","name": "shayuapi","type": 3, "api": "./BZ.js", "ext":"HTTPS://shayuapi.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
@@ -52,7 +52,7 @@
 
 {"key": "jkun资源","name": "jkun资源","type": 3, "api": "./BZ.js", "ext": "https://jkunzyapi.com/api.php/seaxml/vod", "searchable": 1,"quickSearch": 1},
 {"key": "jkun资源2","name": "jkun资源2","type": 3, "api": "./BZ.js", "ext": "https://www.jkunzyapi.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
-{"key": "奥斯卡资源","name":"奥斯卡资源","type": 3, "api": "./BZ.js", "ext": "https://aosikazy.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
+{"key": "奥斯卡资源","name":"奥斯卡资源","type": 3, "api": "./BZ.js", "ext": "https://aosikazy.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1}
 
 ],
 "lives":[
@@ -62,8 +62,8 @@
 
 ],
 "parses": [
-		{"name": "Json聚合","type": 3, "api": "./BZ.js","url": "Demo" },
-		{"name": "Web聚合","type": 3, "api": "./BZ.js","url": "Web"}
+		{"name": "Json聚合","type": 3,"url": "Demo" },
+		{"name": "Web聚合","type": 3,"url": "Web"}
 	]
 }
     
