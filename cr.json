@@ -2,6 +2,7 @@
 "wallpaper":"./my/imgs/bz.jpg",
 "spider":"./my/sp.jar",
 "sites": [
+{"key": "艾旦影视","name": "艾旦影视","type": 3, "api": "./BZ.js", "ext":"https://lovedan.net/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key":"vv001","name":"️💃女優💃","type":4,"api":"./my/lib/cr/00title05151.json","searchable":0,"quickSearch":0,"filterable":0},
 {"key":"vv002","name":"️👠番號👠","type":4,"api":"./my/lib/cr/00title05152.json","searchable":0,"quickSearch":0,"filterable":0},
 {"key":"vv003","name":"️👙主題👙","type":4,"api":"./my/lib/cr/00title05153.json","searchable":0,"quickSearch":0,"filterable":0},
@@ -24,7 +25,6 @@
 {"key": "草榴资源","name":"草榴资源","type": 3, "api": "./BZ.js", "ext":"https://www.caoliuzyw.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "PGX電影","name":"PGX電影","type": 3, "api": "./BZ.js", "ext":"https://www.pgxdy.com/api/json.php", "searchable": 1,"quickSearch": 1},
 {"key": "155资源","name":"155资源","type": 3, "api": "./BZ.js", "ext":"https://155api.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
-{"key": "艾旦影视","name": "艾旦影视","type": 3, "api": "./BZ.js", "ext":"https://lovedan.net/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "laosebizy","name": "laosebizy","type": 3, "api": "./BZ.js", "ext":"https://laosebizy.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "beiyong","name":"beiyong","type": 3, "api": "./BZ.js", "ext":"https://beiyong.slapibf.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "玉兔资源","name":"玉兔资源","type": 3, "api": "./BZ.js", "ext":"https://yutuzy3.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
