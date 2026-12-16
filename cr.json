@@ -2,12 +2,10 @@
 "wallpaper":"./my/imgs/bz.jpg",
 "spider":"./my/sp.jar",
 "sites": [
-{"key":"BZXX","name":"BZBB","type":3,"api": "./BZ.js", "ext": "https://api.niuniuzy.me/api.php/provide/vod/"},
-{"key": "shayuapi","name": "shayuapi","type": 3, "api": "./BZ.js", "ext":"HTTPS://shayuapi.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
-
 {"key":"vv001","name":"️💃女優💃","type":4,"api":"./my/lib/cr/00title05151.json","searchable":0,"quickSearch":0,"filterable":0},
 {"key":"vv002","name":"️👠番號👠","type":4,"api":"./my/lib/cr/00title05152.json","searchable":0,"quickSearch":0,"filterable":0},
 {"key":"vv003","name":"️👙主題👙","type":4,"api":"./my/lib/cr/00title05153.json","searchable":0,"quickSearch":0,"filterable":0},
+{"key":"my_vod", "name":"我的收藏2", "type":1, "api":"https://tvbox.watano.top/provide/vod/", "searchable":1, "quickSearch":1}
 
 {"key": "老色逼资源","name": "老色逼资源","type": 3, "api": "./BZ.js", "ext":"https://apilsbzy1.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "速播资源","name": "速播资源","type": 3, "api": "./BZ.js", "ext":"https://subocaiji.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
@@ -37,6 +35,7 @@
 {"key": "slapibf","name":"slapibf","type": 3, "api": "./BZ.js", "ext":"https://slapibf.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "lebozy5","name":"lebozy5","type": 3, "api": "./BZ.js", "ext":"http://lebozy5.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "apiyutu","name":"apiyutu","type": 3, "api": "./BZ.js", "ext":"https://apiyutu.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
+{"key": "shayuapi","name": "shayuapi","type": 3, "api": "./BZ.js", "ext":"HTTPS://shayuapi.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "jkun资源3","name": "jkun资源3","type": 3, "api": "./BZ.js", "ext":"https://jkunzy.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "91麻豆","name": "91麻豆","type": 3, "api": "./BZ.js", "ext":"https://91md.me/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
 {"key": "滴滴资源","name":"滴滴资源","type": 3, "api": "./BZ.js", "ext":"https://api.ddapi.cc/api.php/provide/vod", "searchable": 1,"quickSearch": 1},
