@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 独立.js —— 裸 JS Spider 实战版：接口地址来自配置 ext（牛牛 maccms）
  *
  * 配置:
@@ -16,11 +16,15 @@
  *
  * 不同壳注入的网络函数名不同(req / request / http)，下面 fetchText 做兼容。
  */
-var proxy="http://netbook.watano.top/cdn/";
+var proxy="https://tvbox.watano.top/cdn/";
+var originAPI='';
 var API = '';   // 真实接口地址，由 init 从 ext 取得
 var HOST='';
 var UA = 'MOBILE_UA';//'Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/95 Mobile Safari/537.36';
-
+var TOKEN = 'ABABC12123';
+var SAVEURL = 'https://tvbox.watano.top/api/save';
+var LAST = '';     // 最近一次保存结果，debug=true 时回显在备注里
+var DEBUG = true;
 // ===== 兼容读取 ext（cfg 可能是字符串或对象） =====
 function init(cfg) {
    /* try {
@@ -36,8 +40,10 @@ function init(cfg) {
     }*/
 	API = cfg ;
     API = API.replace(/\/?$/, '');  // 去尾斜杠统一
+	originAPI=API+"";
 	if(API.indexOf("HTTP")>-1)API=proxy+API;
-	HOST=API.substr(API.indexOf("://")+3);
+	
+	HOST=originAPI.substr(originAPI.indexOf("://")+3);
 	HOST=HOST.substr(0,HOST.indexOf("/"));
 	if(HOST.indexOf(":")>0)HOST=HOST.substr(0,HOST.indexOf(":"));
 
@@ -57,15 +63,14 @@ function fetchText(url) {
         } catch (e) {}
     }
     return '';*/
-	 try {
-            var r = req(url, {
-                headers: { 'User-Agent': UA },
-                timeout: 15000
-            });
+	 try {//url="https://www.baidu.com";
+            var r = req(url, {headers: { 'User-Agent': UA }, timeout: 20000});
             if (r && typeof r === 'object' && typeof r.content === 'string') return r.content;
             if (typeof r === 'string') return r;
+			if (r && typeof r === 'object')return JSON.stringify(r);
+			return r;
         } catch (e) {
-			return "";
+			return e.message;
 		}
 }
 
@@ -79,10 +84,27 @@ function getJson(url) {
     try { return JSON.parse(t); } catch (e) { return null; }
 }
 
+function reqPost(url, body) {
+    var hs = {  'Content-Type': 'application/json', 'Authorization': 'Bearer ' + TOKEN, 'User-Agent': UA };
+        // 依次尝试 body / data 两种字段名（壳实现不一）
+        var opts = [
+            { method: 'POST', headers: hs, body: body, timeout: 20000 }
+            //{ method: 'POST', headers: hs, data: body, timeout: 20000 }
+        ];
+        try {
+                var r = req(url, { method: 'POST', headers: hs, body: body, timeout: 20000 });
+                var txt = '';
+                if (typeof r === 'string') txt = r;
+                else if (r && typeof r.content === 'string') txt = r.content;
+                if (txt) return txt;
+         } catch (e) {}
+    return '';
+}
+
 // ===== 首页分类：完全动态，全部来自接口 class 字段 =====
 // 不再写死任何分类：换站点、接口增删分类都自动生效，无需改脚本。
 function home(filter) {
-    var d = getJson(API + '?ac=list');   // ac=list 返回体里带 class 数组
+   var d = getJson(API + '?ac=list');   // ac=list 返回体里带 class 数组
     var classes = [];
    if (d && d.class && d.class.length) {
         for (var i = 0; i < d.class.length; i++) {
@@ -118,20 +140,36 @@ function detail(ids) {
     var id = Object.prototype.toString.call(ids) === '[object Array]' ? ids[0] : ids;
     var d = getJson(API + '?ac=videolist&ids=' + id);
     var it = (d && d.list && d.list[0]) ? d.list[0] : {};
-	var VOD={
-            vod_id: String(it.vod_id || id),
-            vod_name: it.vod_name || '',
-            type_name: it.type_name || '',
-            vod_pic: it.vod_pic || '',
-            vod_year: it.vod_year || '',
-            vod_area: it.vod_area || '',
-            vod_actor: it.vod_actor || '',
-            vod_director: it.vod_director || '',
-            vod_content: (it.vod_blurb || it.vod_content || '').replace(/<[^>]+>/g, '').trim(),
-            vod_remarks: it.vod_remarks || '',
-            vod_play_from: it.vod_play_from || '',
-            vod_play_url: it.vod_play_url || ''
-        };
+
+		
+	var VOD = {
+        vod_id: String(it.vod_id || id),
+        vod_name: it.vod_name || '',
+        type_id: it.type_id !== undefined ? String(it.type_id) : '0',
+        type_name: it.type_name || '',
+        vod_pic: it.vod_pic || '',
+        vod_year: it.vod_year || '',
+        vod_area: it.vod_area || '',
+        vod_actor: it.vod_actor || '',
+        vod_director: it.vod_director || '',
+        vod_content: (it.vod_blurb || it.vod_content || '').replace(/<[^>]+>/g, '').trim(),
+        vod_remarks: it.vod_remarks || '',
+        vod_play_from: it.vod_play_from || '',
+        vod_play_url: it.vod_play_url || '',
+        source: originAPI
+    };
+	
+	   // 推送收藏（失败不影响正常播放）
+    if (SAVEURL && VOD.vod_play_url) {
+        try {
+            var resp = reqPost(SAVEURL, JSON.stringify(VOD));
+            LAST = resp ? (function () { try { var j = JSON.parse(resp); return j.existed ? 'exists:' + j.vod_id : 'ok:' + j.vod_id; } catch (e) { return 'raw:' + resp.substring(0, 60); } })() : 'null';
+        } catch (e) {
+            LAST = 'err:' + e.message;
+        }
+        if (DEBUG) VOD.vod_content = ' [收藏:' + LAST + ']';// VOD.vod_remarks +
+    }
+
     return JSON.stringify({ list: [VOD]});
 }
 
