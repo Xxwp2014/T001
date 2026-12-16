@@ -19,6 +19,7 @@
 var proxy="http://netbook.watano.top/cdn/";
 var API = '';   // 真实接口地址，由 init 从 ext 取得
 var HOST='';
+var UA = 'MOBILE_UA';//'Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 Chrome/95 Mobile Safari/537.36';
 
 // ===== 兼容读取 ext（cfg 可能是字符串或对象） =====
 function init(cfg) {
@@ -57,7 +58,10 @@ function fetchText(url) {
     }
     return '';*/
 	 try {
-            var r = req(url);
+            var r = req(url, {
+                headers: { 'User-Agent': UA },
+                timeout: 150000
+            });
             if (r && typeof r === 'object' && typeof r.content === 'string') return r.content;
             if (typeof r === 'string') return r;
         } catch (e) {
