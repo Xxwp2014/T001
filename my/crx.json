@@ -54,12 +54,6 @@
 {"key": "奥斯卡资源","name":"奥斯卡资源","type": 3, "api": "./BZ.js", "ext": "https://aosikazy.com/api.php/provide/vod", "searchable": 1,"quickSearch": 1}
 
 ],
-"lives":[
-	{"name":"直播1","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/c120487/00/main/00live05155.txt"},
-	{"name":"直播2","type":0,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/c120487/00/main/00live051555.txt"},
-	{"name":"直播3","type":0,"url":"https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/txt/adult.txt"}
-
-],
 "parses": [
 		{"name": "Json聚合","type": 3,"url": "Demo" },
 		{"name": "Web聚合","type": 3,"url": "Web"}
