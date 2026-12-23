@@ -2,10 +2,23 @@
 	"urls":[
 		{"url":"https://700sjro44343.vicp.fun/eggp/1015/tv.json","name":"TV"},
 		{"url":"https://盒子迷.top/禁止贩卖","name":"禁止贩卖"} ,
-		{"url":"http://www.饭太硬.net/tv","name":"饭太硬"} ,
+		{"url":"http://www.饭太硬.cc/tv","name":"饭太硬cc"} ,
 		{"url":"https://raw.liucn.cc/box/m.json","name":"liucn"} ,
+		{"url":"https://jihulab.com/yueer/yueera/-/raw/main/11.17/yueer.json","name":"月儿"},		
+		{"url":"https://jihulab.com/happyhome/home/-/raw/main/online.json","name":"幸福之家"},
+		{"url":"http://tvbox.xn--4kq62z5rby2qupq9ub.top/","name":"王小二"},		
+		{"url":"http://cdn.qiaoji8.com/tvbox.json","name":"巧技"},
+		{"url":"https://gh-proxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json","name":"南风"},
 		{"url":"https://gh-proxy.com/https://raw.githubusercontent.com/Xxwp2014/T001/refs/heads/main/tv/my.json","name":"MY"},
 		{"url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json","name": "🎬高天流云"},
-		{"url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json","name": "🎬香雅情"}
+		{"url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json","name": "🎬香雅情"},
+		{"url":"http://www.饭太硬.net/tv","name":"饭太硬net"} ,
+		{"url":"http://www.饭太硬.com/tv","name":"饭太硬com"} ,
+		{"url":"http://fty.xxooo.cf/tv","name":"饭太硬备用"}
 	]
 }
+
+
+
+//  {"url":"https://gh-proxy.com/https://raw.githubusercontent.com/Xxwp2014/T001/refs/heads/main/tv/1015tv.json","name":"TV"},
+// https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx365_lite.m3u
