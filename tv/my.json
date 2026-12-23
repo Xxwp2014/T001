@@ -1,4 +1,4 @@
-﻿{
+{
 "wallpaper":"./bz.jpg",
 "spider":"./sp.jar",
 "sites": [
@@ -40,7 +40,25 @@
 {"key":"cctv","name":"📺央视｜大全","type":3,"api":"csp_CCTV","searchable":0,"filterable":0,"ext":"央视大全.json"}
 
 ],
-
+  "lives": [
+    {
+      "name": "bbxx365",
+      "type": 0,
+      "url": "https://gh-proxy.net/https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx365_lite.m3u",
+      "playerType": 1
+    },
+    {
+      "name": "Guovin",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u"
+    },
+    {
+      "name": "其他",
+      "type": 0,
+      "url": "https://gh-proxy.net/https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/others_output.txt",
+      "playerType": 1
+    }
+  ],
  "parses": [
 {"name": "Json聚合","type": 3,"url": "Demo" },
 {"name": "Web聚合","type": 3,"url": "Web"},
